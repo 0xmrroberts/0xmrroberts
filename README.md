@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm 0xmrroberts
 
-<!--
-**0xmrroberts/0xmrroberts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Transitioning from heavy diesel diagnostics into cybersecurity, focused on **SOC analysis, threat investigation, and blue-team fundamentals**—with a long-term goal of penetration testing.
 
-Here are some ideas to get you started:
+## Currently Working On
+- **Labs:** Hack The Box Academy & TryHackMe
+- **Home Lab:** VirtualBox running Parrot OS and Kali Linux
+- **Upcoming Certifications:** Google Cybersecurity Certificate, CompTIA Security+
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Completed Modules & Labs
+- **Hack The Box Academy** — Web Requests (HTTP methods, cookies, auth, JSON APIs with `curl`)
+
+## Core Skills in Progress
+- Linux command line & Windows troubleshooting
+- HTTP/networking fundamentals & packet analysis (Wireshark)
+- Log analysis & alert triage
+
+## Links
+- [LinkedIn] linnkedin.com/in/0xmrroberts
+- [Hack The Box Profile] https://profile.hackthebox.com/profile/01a285a7-dcfa-7841-b8ea-f2f4ccb9a25b?utm_medium=copy_url
