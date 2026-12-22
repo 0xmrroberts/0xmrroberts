@@ -16,5 +16,5 @@ Transitioning from heavy diesel diagnostics into cybersecurity, focused on **SOC
 - Log analysis & alert triage
 
 ## Links
-- [LinkedIn] linnkedin.com/in/0xmrroberts
+- [LinkedIn] https://linnkedin.com/in/0xmrroberts
 - [Hack The Box Profile] https://profile.hackthebox.com/profile/01a285a7-dcfa-7841-b8ea-f2f4ccb9a25b?utm_medium=copy_url
